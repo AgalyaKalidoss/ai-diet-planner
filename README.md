@@ -1,20 +1,129 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+Here is a **clean, professional, GitHub-ready README.md** (with badges and proper formatting) 👇
+You can directly paste this into your `README.md`.
 
-# Run and deploy your AI Studio app
+---
 
-This contains everything you need to run your app locally.
+# 🥗 AI-Powered Diet Planner
 
-View your app in AI Studio: https://ai.studio/apps/drive/12ONWkz4u5NQUtT1UmRTbathjoSruVj_k
+![React](https://img.shields.io/badge/Frontend-React-blue)
+![TypeScript](https://img.shields.io/badge/Language-TypeScript-blue)
+![Node.js](https://img.shields.io/badge/Backend-Node.js-green)
+![API](https://img.shields.io/badge/API-Gemini-orange)
+![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
-## Run Locally
+An AI-driven web application that provides personalized diet and meal recommendations through a conversational chat interface. The system integrates Generative AI with a modern React + TypeScript architecture to deliver real-time, intelligent responses.
 
-**Prerequisites:**  Node.js
+---
 
+## 🚀 Features
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+* 💬 Conversational chat-based diet assistant
+* 🥗 Personalized meal recommendations
+* ⚡ Real-time API integration
+* 📱 Fully responsive UI
+* 🔐 Secure API key management using environment variables
+* 🧩 Modular and scalable project structure
+
+---
+
+## 🛠️ Tech Stack
+
+**Frontend**
+
+* React.js
+* TypeScript
+* Vite
+* HTML5
+* CSS3
+* Bootstrap
+
+**Backend / API Integration**
+
+* Node.js
+* Express.js
+* Google Gemini API
+
+---
+
+## 📂 Project Structure
+
+```
+ai-diet-planner/
+│
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── services/
+│   ├── App.tsx
+│   └── main.tsx
+│
+├── .env.local
+├── package.json
+└── README.md
+```
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1️⃣ Clone the Repository
+
+```bash
+git clone https://github.com/your-username/ai-diet-planner.git
+cd ai-diet-planner
+```
+
+### 2️⃣ Install Dependencies
+
+```bash
+npm install
+```
+
+### 3️⃣ Configure Environment Variables
+
+Create a `.env.local` file in the root directory:
+
+### 4️⃣ Run the Application
+
+```bash
+npm run dev
+```
+
+App will run at:
+
+```
+http://localhost:5173
+```
+
+---
+
+## 🎯 Project Highlights
+
+* AI integration in modern web applications
+* Secure configuration using environment variables
+* Real-time conversational UI
+* Type-safe development with TypeScript
+* Clean and maintainable folder architecture
+
+---
+
+## 📌 Future Enhancements
+
+* User authentication & profile management
+* Nutrition tracking dashboard
+* Calorie analytics visualization
+* Deployment with CI/CD integration
+
+---
+
+## 👨‍💻 Author
+
+Developed as a full-stack AI-based web application project using modern web technologies.
+
+---
+
+If you want, I can now give:
+
+* 🔥 A portfolio-ready version (more impressive)
+* ⭐ How to add project screenshots to GitHub
+* 🚀 Steps to deploy on Vercel and add live link badge
